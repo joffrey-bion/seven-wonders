@@ -19,7 +19,7 @@ logback-classic = "1.6.8"
 loki-logback-appender = "2.1.1"
 micrometer-registry-prometheus = "1.18.1"
 slf4j = "2.0.20"
-spring-boot = "4.2.0"
+spring-boot = "4.2.1"
 
 # kotlin-react-redux no longer exists after pre.785
 # See: https://github.com/JetBrains/kotlin-wrappers/issues/2385
